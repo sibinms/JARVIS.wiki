@@ -1,1 +1,0 @@
-Step 4: Invalidate the Cache (Optional)
